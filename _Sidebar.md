@@ -1,7 +1,7 @@
-** PyRule Wiki **
+# PyRule Wiki
 
-[Home](https://github.com/carpeyoyo/PyRule/wiki) <br>
+[Home](https://github.com/carpeyoyo/PyRule/wiki) 
 
-[Programming Interface](https://github.com/carpeyoyo/PyRule/wiki/Programming-Interface) <br>
+[Programming Interface](https://github.com/carpeyoyo/PyRule/wiki/Programming-Interface) 
 
 [Custom Save Script Interface](https://github.com/carpeyoyo/PyRule/wiki/Custom-Save-Script-Interface)
